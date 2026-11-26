@@ -15,7 +15,10 @@
 }
 */
 {...}: {
-  flake.nixosModules.network = {...}: {
+  flake.nixosModules.network = {pkgs, ...}: {
+    environment.systemPackages = with pkgs; [
+      localsend
+    ];
     networking = {
       networkmanager = {
         enable = true;

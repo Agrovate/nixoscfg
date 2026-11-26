@@ -11,7 +11,7 @@
       lutris
       protonup-ng
       unrar
-      mgba
+      retroarch
     ];
     programs.gamemode.enable = true;
 

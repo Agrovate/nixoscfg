@@ -12,9 +12,8 @@
       keepassxc
       docker-compose
       aria2
-      localsend
       firefox
-      mgba
+      retroarch
       qbittorrent
       mpv
     ];
