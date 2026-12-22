@@ -23,7 +23,7 @@
     swiss.url = "github:Agrovate/swiss";
     project-maxxer.url = "github:Agrovate/project-maxxer";
     nvim.url = "github:Agrovate/nvim";
-    dotfiles.url = "path:/home/snow/dotfiles";
+    #dotfiles.url = "path:/home/snow/dotfiles";
 
     quickshell = {
       url = "github:Agrovate/quickshell";
