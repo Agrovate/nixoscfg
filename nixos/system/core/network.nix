@@ -1,6 +1,14 @@
 /*
-{self,inputs,...}: {
-  flake.nixosModules.network = {pkgs,lib,...}: {
+{
+  self,
+  inputs,
+  ...
+}: {
+  flake.nixosModules.network = {
+    pkgs,
+    lib,
+    ...
+  }: {
     networking = {
       networkmanager = {
         enable = true;
@@ -12,11 +20,15 @@
         enable = false;
       };
     };
+  };
 }
 */
 {...}: {
   flake.nixosModules.network = {pkgs, ...}: {
+    services.usbmuxd.enable = true;
+
     environment.systemPackages = with pkgs; [
+      libimobiledevice
       localsend
     ];
     networking = {

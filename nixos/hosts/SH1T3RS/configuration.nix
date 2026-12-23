@@ -13,7 +13,7 @@
       nautilus
       keepassxc
       aria2
-      localsend
+      librewolf
       firefox
     ];
   };
